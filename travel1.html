@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sifat Ahmed | Cox's Bazar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Sifat</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="travel1.html" class="active">Cox's Bazar</a></li>
+        <li><a href="travel2.html">Sajek Valley</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="travel-hero coxs-bazar">
+    <div class="travel-hero-content">
+      <h1>Cox's Bazar</h1>
+      <p>The longest natural sea beach in the world — where the Bay of Bengal meets endless golden sands.</p>
+    </div>
+  </section>
+
+  <div class="travel-detail">
+    <div class="travel-intro">
+      <h2>Why I Love Cox's Bazar</h2>
+      <div class="section-divider" style="margin: 1rem auto;"></div>
+      <p>Cox's Bazar holds a special place in my heart. Stretching over 120 kilometers along the Bay of Bengal, it's not just a beach — it's an experience. The serene sunrise over the endless horizon, the sound of waves crashing against the shore, and the warm hospitality of the local people make it my ultimate escape from the hustle of city life.</p>
+    </div>
+
+    <div class="travel-highlights">
+      <div class="highlight-card">
+        <div class="icon"><i class="fas fa-umbrella-beach"></i></div>
+        <h3>Laboni Beach</h3>
+        <p>The main beach area with gentle waves, perfect for evening strolls, horse riding, and catching the most vibrant sunsets over the bay.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="icon"><i class="fas fa-water"></i></div>
+        <h3>Inani Beach</h3>
+        <p>A quieter stretch known for its coral stones and crystal-clear water. Ideal for swimming and photography away from the crowds.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="icon"><i class="fas fa-mountain"></i></div>
+        <h3>Himchari National Park</h3>
+        <p>A lush tropical forest with a stunning waterfall just a few kilometers from Cox's Bazar. The trek offers panoramic views of the coastline.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="icon"><i class="fas fa-fish"></i></div>
+        <h3>Sea Fish Market</h3>
+        <p>Fresh catch straight from the Bay of Bengal. Grilled lobster, prawns, and pomfret at the beachside restaurants are absolutely unforgettable.</p>
+      </div>
+    </div>
+
+    <div class="travel-gallery">
+      <div class="gallery-item">
+        <i class="fas fa-image"></i>
+        <span>Sunset at Laboni Beach</span>
+      </div>
+      <div class="gallery-item">
+        <i class="fas fa-image"></i>
+        <span>Inani Beach Shoreline</span>
+      </div>
+      <div class="gallery-item">
+        <i class="fas fa-image"></i>
+        <span>Himchari Waterfall</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 Sifat Ahmed. Built with passion.</p>
+      <div class="footer-social">
+        <a href="https://github.com/SifatAhmed28" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sifatahmed" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:sifat.ahmed02@northsouth.edu" aria-label="Email"><i class="far fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/053ecf31a8.js" crossorigin="anonymous"></script>
+  <script>
+    document.getElementById('mobileToggle').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
